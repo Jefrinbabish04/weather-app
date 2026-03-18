@@ -59,7 +59,7 @@ npm run dev
 
 ## 📸 Screenshots
 
-(Add your screenshots here)
+![Home](./screenshots/home.png)
 
 ---
 
